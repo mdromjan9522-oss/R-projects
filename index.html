@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R Projects</title>
+    <link rel="icon" type="image/png" href="R.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <header>
+        <div class="container">
+            <img src="R.png" alt="R Logo" class="header-logo">
+            <h1>Romjan Projects</h1>
+            <p>I make projects that help people and make their lives easier.</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="container" id="projects-container">
+            <!-- Projects will be dynamically loaded here by script.js -->
+        </div>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content project-modal-content">
+            <div class="modal-header">
+                <div class="logo-wrapper large-logo">
+                    <img id="modal-logo" src="R.png" alt="Logo">
+                </div>
+                <div class="header-text">
+                    <span id="modal-category" class="category-badge">Category</span>
+                    <h2 id="modal-title">Project Title</h2>
+                </div>
+                <button class="close-modal" onclick="closeProjectModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="modal-description">Project description goes here...</p>
+            </div>
+            <div class="modal-footer">
+                <button id="modal-visit-btn" class="project-link" style="border: none; cursor: pointer; width: 100%;">Visit Website</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal Notification Popup -->
+    <div id="notification-popup" class="notification-popup">
+        <div class="notification-content">
+            <span id="notification-message">Message here</span>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div id="footer-socials" class="footer-socials">
+                <!-- Social icons will be loaded here -->
+            </div>
+            <p>&copy; 2026 R Projects. All rights reserved.</p>
+            <p class="contact-email">Connect us: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mdromjan9522@gmail.com" target="_blank">mdromjan9522@gmail.com</a></p>
+            <p class="developer-credit">Developed by <span class="rgb-text">romjan</span></p>
+        </div>
+    </footer>
+
+    <a href="https://t.me/Rd_0942" class="floating-admin-btn" title="Contact on Telegram" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/128/2111/2111710.png" alt="Telegram Icon">
+    </a>
+
+    <!-- Firebase SDKs -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
